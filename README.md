@@ -1,0 +1,2 @@
+# Oyun-mc
+Minecraft oynu
